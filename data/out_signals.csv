@@ -1,5 +1,3 @@
 date,ticker,strategy,setup,action,buy_zone_low,buy_zone_high,confirm_today,close,ema9,ema20,atr14,vol,vol20,notes,market_ok,market_reason,next_earnings
-2026-12-03,AAPL,BASE,True,EXIT_CANDIDATE,350.13,351.2,False,346.85,351.2,350.13,7.29,33543946,44531098,Close below EMA20,False,SPY below EMA20/SMA50 or SMA50 not rising ; QQQ below EMA20/SMA50 or SMA50 not rising,
-2026-12-03,TSLA,BASE,True,WAIT_FOR_PULLBACK,395.02,406.44,True,424.76,406.44,395.02,19.34,25039222,34429067,Price extended above buy zone,False,SPY below EMA20/SMA50 or SMA50 not rising ; QQQ below EMA20/SMA50 or SMA50 not rising,
-2026-12-03,AVGO,BASE,True,WAIT_FOR_PULLBACK,329.93,330.54,True,344.08,330.54,329.93,19.55,16564718,32305841,Price extended above buy zone,False,SPY below EMA20/SMA50 or SMA50 not rising ; QQQ below EMA20/SMA50 or SMA50 not rising,
-2026-12-03,AMZN,BASE,True,WAIT_FOR_PULLBACK,257.61,258.01,False,258.78,258.01,257.61,10.32,34819108,47456795,Price extended above buy zone,False,SPY below EMA20/SMA50 or SMA50 not rising ; QQQ below EMA20/SMA50 or SMA50 not rising,
+2026-12-04,AAPL,BASE,True,EXIT_CANDIDATE,349.73,350.13,False,345.87,350.13,349.73,7.34,34402411,42467272,Close below EMA20,False,SPY below EMA20/SMA50 or SMA50 not rising ; QQQ below EMA20/SMA50 or SMA50 not rising,
+2026-12-04,TSLA,BASE,True,WAIT_FOR_PULLBACK,396.51,407.28,False,410.65,407.28,396.51,19.18,31356048,32013094,Price extended above buy zone,False,SPY below EMA20/SMA50 or SMA50 not rising ; QQQ below EMA20/SMA50 or SMA50 not rising,
