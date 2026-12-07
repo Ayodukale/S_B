@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T02:52:08+00:00",
+  "generated_at_utc": "2026-12-07T02:27:37+00:00",
   "universe_source": "watchlist.txt",
   "signals": [
     {
@@ -35,8 +35,8 @@
       "ema9": 407.28,
       "ema20": 396.51,
       "atr14": 19.18,
-      "vol": 31356048,
-      "vol20": 32013094,
+      "vol": 31365757,
+      "vol20": 32013840,
       "notes": "Price extended above buy zone",
       "market_ok": false,
       "market_reason": "SPY below EMA20/SMA50 or SMA50 not rising ; QQQ below EMA20/SMA50 or SMA50 not rising",
